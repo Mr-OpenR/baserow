@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-15 14:48+0000\n"
+"POT-Creation-Date: 2026-07-06 10:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -214,21 +214,31 @@ msgstr ""
 msgid "Applications \"%(application_names)s\" (%(application_ids)s) imported"
 msgstr ""
 
+#: src/baserow/core/admin/users/actions.py:18
+msgid "Admin disable two-factor authentication"
+msgstr ""
+
+#: src/baserow/core/admin/users/actions.py:20
+#, python-format
+msgid ""
+"Admin \"%(user_email)s\" (%(user_id)s) disabled two-factor authentication of "
+"user \"%(disabled_user_email)s\" (%(disabled_user_id)s)."
+msgstr ""
+
 #: src/baserow/core/emails.py:97
 #: src/baserow/core/templates/baserow/core/user/email_pending_verification.html:173
 msgid "Please confirm email"
 msgstr ""
 
-#: src/baserow/core/emails.py:115
-#, python-format
-msgid "%(by)s invited you to %(workspace_name)s - Baserow"
+#: src/baserow/core/emails.py:117
+msgid "You've been invited to collaborate on Baserow"
 msgstr ""
 
-#: src/baserow/core/emails.py:148
+#: src/baserow/core/emails.py:146
 msgid "You have 1 new notification - Baserow"
 msgstr ""
 
-#: src/baserow/core/emails.py:150
+#: src/baserow/core/emails.py:148
 #, python-format
 msgid "You have %(count)d new notifications - Baserow"
 msgstr ""
@@ -246,7 +256,7 @@ msgstr ""
 msgid "Unlabeled"
 msgstr ""
 
-#: src/baserow/core/handler.py:2173 src/baserow/core/user/handler.py:275
+#: src/baserow/core/handler.py:2176 src/baserow/core/user/handler.py:275
 #, python-format
 msgid "%(name)s's workspace"
 msgstr ""
@@ -348,7 +358,7 @@ msgstr[1] ""
 #: src/baserow/core/templates/baserow/core/user/change_email_confirmation.html:207
 #: src/baserow/core/templates/baserow/core/user/password_changed.html:189
 #: src/baserow/core/templates/baserow/core/user/reset_password.html:207
-#: src/baserow/core/templates/baserow/core/workspace_invitation.html:202
+#: src/baserow/core/templates/baserow/core/workspace_invitation.html:207
 msgid ""
 "Baserow is an open source no-code database tool which allows you to "
 "collaborate on projects, customers and more. It gives you the powers of a "
@@ -479,11 +489,15 @@ msgstr ""
 #: src/baserow/core/templates/baserow/core/workspace_invitation.html:178
 #, python-format
 msgid ""
-"<strong>%(first_name)s</strong> has invited you to collaborate on "
-"<strong>%(workspace_name)s</strong>."
+"<strong>%(first_name)s</strong> (%(invited_by_email)s) has invited you to "
+"collaborate on <strong>%(workspace_name)s</strong>."
 msgstr ""
 
-#: src/baserow/core/templates/baserow/core/workspace_invitation.html:187
+#: src/baserow/core/templates/baserow/core/workspace_invitation.html:183
+msgid "If you don't recognize this sender, you can safely ignore this email."
+msgstr ""
+
+#: src/baserow/core/templates/baserow/core/workspace_invitation.html:192
 msgid "Accept invitation"
 msgstr ""
 
